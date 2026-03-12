@@ -1,0 +1,6 @@
+{
+  "version": "1.1.0",
+  "download_url": "https://github.com/TU_USUARIO/TU_REPO/releases/download/v1.1.0/app.zip",
+  "sha256": "PEGAR_AQUI_EL_HASH_SHA256_DEL_ZIP",
+  "notes": "Correcciones de errores y mejoras de rendimiento"
+}
